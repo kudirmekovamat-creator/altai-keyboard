@@ -1,0 +1,2 @@
+# Device test record
+Windows 0.9.1: 10/10 user-reported checks passed; left Alt+Shift language switching restored by enabling Windows input language hotkey. Right Alt untested. Android 0.9.2: 13/14 checks passed, including all letters, long presses, punctuation, digits and ergonomics. Clean installation succeeded; in-place update was not attempted. iOS/macOS/Linux untested. 1.0.0 requires a fresh build and smoke tests on Windows and Android, including in-place update. No device test of 1.0.0 is claimed.

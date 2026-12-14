@@ -1,4 +1,2 @@
 # Draft inquiry — not submitted
-Dear Keyman team,
-We are preparing a Southern Altai (alt) keyboard for desktop and mobile. Is there an existing maintained layout that we should contribute to instead? We would welcome guidance on repository placement, licensing and package validation. Our source has not yet been compiled or tested on devices.
-Thank you.
+Dear Keyman team, we have developed an Altai (alt) Cyrillic keyboard with Windows and mobile layouts. The previous builds were tested on Windows and Android; iOS remains untested. Source: https://github.com/kudirmekovamat-creator/altai-keyboard . We would welcome guidance on existing maintained layouts, repository placement, licensing and submission requirements. Thank you.

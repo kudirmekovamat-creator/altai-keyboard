@@ -1,0 +1,2 @@
+# Installation
+Install Keyman from https://keyman.com/ and open altai.kmp. On Windows start Keyman and select Altai with Win+Space. If Left Alt+Shift does not switch languages, enable it in Windows Advanced keyboard settings → Input language hot keys. Alt with physical E/J/Y/L produces ӱ/ӧ/ҥ/ј; Shift and Caps Lock control case. On Android open the KMP in Keyman, enable Keyman as a system keyboard and select Altai. Long press е or ь for ё or ъ. To update, try opening the new package without uninstalling the old one; Android in-place updates are unverified. iOS is untested.
