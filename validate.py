@@ -2,11 +2,11 @@ from pathlib import Path
 import json, xml.etree.ElementTree as ET
 p=Path(__file__).parent
 a=json.loads((p/'layout.json').read_text()); letters=set(a['alphabet']); assert len(letters)==37
-assert set(sum(a['touch_rows'],[]))==letters
+assert set(sum(a['touch_rows'],[])) | set(a['long_press'].values()) == letters
 j=json.loads((p/'keyman/source/altai.keyman-touch-layout').read_text())
 layers={l['id']:l for l in j['phone']['layer']}
 for name,expected in [('default',letters),('shift',{x.upper() for x in letters}),('numeric',set('0123456789'))]:
- keys=[k for r in layers[name]['row'] for k in r['key']]; assert expected <= {k.get('text') for k in keys}
+ keys=[k for r in layers[name]['row'] for k in r['key']]; assert expected <= {k.get('text') for k in keys} | {s.get('text') for k in keys for s in k.get('sk',[])}
  assert all(k.get('nextlayer',name) in layers for k in keys)
  assert any(k['id']=='K_LOPT' for k in keys)
 for f in (p/'cldr').glob('*.xml'): ET.parse(f)
@@ -25,11 +25,18 @@ for layer in layers.values():
     assert chr(int(key['id'][2:],16))==key['text']
     assert unicodedata.normalize('NFC',key['text'])==key['text']
 print('PASS: hardware rule coverage, unique hardware rules, touch Unicode IDs and NFC.')
-expected_rows=['йцуӱкенҥгшщзхъ','фывапроӧлдјжэ','ячсмитьбюё']
+expected_rows=['йцуӱкенҥгшщзх','фывапроӧлдјжэ','ячсмитьбю']
 assert [''.join(r) for r in a['touch_rows']]==expected_rows
 for name in ('default','shift'):
- actual=[''.join(k['text'] for k in r['key']) for r in layers[name]['row'][:-1]]
+ rows=layers[name]['row']; assert len(rows)==5
+ assert ''.join(k['text'] for k in rows[0]['key'])=='1234567890'
+ actual=[''.join(k['text'] for k in r['key'] if k['id'].startswith('U_')) for r in rows[1:4]]
  assert actual==[r.upper() if name=='shift' else r for r in expected_rows]
+ assert all(sum(int(k['width']) for k in r['key'])==1300 for r in rows)
+ for r in rows:
+  for k in r['key']:
+   for s in k.get('sk',[]): assert chr(int(s['id'][2:],16))==s['text']
+ assert {s['text'] for r in rows for k in r['key'] for s in k.get('sk',[])}==set('ЁЪ' if name=='shift' else 'ёъ')
 rulemap=dict(rules)
 for key,c in a['desktop_altgr'].items():
  for alt in ('LALT','RALT'):

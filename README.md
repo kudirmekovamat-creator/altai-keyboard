@@ -1,2 +1,2 @@
-# Altai Keyboard v0.9.1
-Southern Altai (alt). Explicit Caps/NCaps rules for Alt letters; Shift reverses case with Caps Lock on. Ordinary letter, punctuation and mobile rules unchanged. v0.9 passed 14 user tests; Caps Lock issue reported. v0.9.1 compilation and runtime pending. Start Keyman before typing; restart applications if necessary.
+# Altai Keyboard v0.9.2
+Southern Altai (alt). Mobile layout: five rows, digits, long press Е/Ё and Ь/Ъ, direct Altai letters, punctuation and wide space. Windows rules unchanged from v0.9.1. Windows v0.9.1 passed 10/10; Android 11/12 (ergonomics pending). v0.9.2 requires compilation and device tests.

@@ -9,73 +9,63 @@
             "id": 1,
             "key": [
               {
-                "id": "U_0439",
-                "text": "й",
+                "id": "U_0031",
+                "text": "1",
+                "width": "130",
                 "nextlayer": "default"
               },
               {
-                "id": "U_0446",
-                "text": "ц",
+                "id": "U_0032",
+                "text": "2",
+                "width": "130",
                 "nextlayer": "default"
               },
               {
-                "id": "U_0443",
-                "text": "у",
+                "id": "U_0033",
+                "text": "3",
+                "width": "130",
                 "nextlayer": "default"
               },
               {
-                "id": "U_04F1",
-                "text": "ӱ",
+                "id": "U_0034",
+                "text": "4",
+                "width": "130",
                 "nextlayer": "default"
               },
               {
-                "id": "U_043A",
-                "text": "к",
+                "id": "U_0035",
+                "text": "5",
+                "width": "130",
                 "nextlayer": "default"
               },
               {
-                "id": "U_0435",
-                "text": "е",
+                "id": "U_0036",
+                "text": "6",
+                "width": "130",
                 "nextlayer": "default"
               },
               {
-                "id": "U_043D",
-                "text": "н",
+                "id": "U_0037",
+                "text": "7",
+                "width": "130",
                 "nextlayer": "default"
               },
               {
-                "id": "U_04A5",
-                "text": "ҥ",
+                "id": "U_0038",
+                "text": "8",
+                "width": "130",
                 "nextlayer": "default"
               },
               {
-                "id": "U_0433",
-                "text": "г",
+                "id": "U_0039",
+                "text": "9",
+                "width": "130",
                 "nextlayer": "default"
               },
               {
-                "id": "U_0448",
-                "text": "ш",
-                "nextlayer": "default"
-              },
-              {
-                "id": "U_0449",
-                "text": "щ",
-                "nextlayer": "default"
-              },
-              {
-                "id": "U_0437",
-                "text": "з",
-                "nextlayer": "default"
-              },
-              {
-                "id": "U_0445",
-                "text": "х",
-                "nextlayer": "default"
-              },
-              {
-                "id": "U_044A",
-                "text": "ъ",
+                "id": "U_0030",
+                "text": "0",
+                "width": "130",
                 "nextlayer": "default"
               }
             ]
@@ -84,68 +74,89 @@
             "id": 2,
             "key": [
               {
-                "id": "U_0444",
-                "text": "ф",
+                "id": "U_0439",
+                "text": "й",
+                "width": "100",
                 "nextlayer": "default"
               },
               {
-                "id": "U_044B",
-                "text": "ы",
+                "id": "U_0446",
+                "text": "ц",
+                "width": "100",
                 "nextlayer": "default"
               },
               {
-                "id": "U_0432",
-                "text": "в",
+                "id": "U_0443",
+                "text": "у",
+                "width": "100",
                 "nextlayer": "default"
               },
               {
-                "id": "U_0430",
-                "text": "а",
+                "id": "U_04F1",
+                "text": "ӱ",
+                "width": "100",
                 "nextlayer": "default"
               },
               {
-                "id": "U_043F",
-                "text": "п",
+                "id": "U_043A",
+                "text": "к",
+                "width": "100",
                 "nextlayer": "default"
               },
               {
-                "id": "U_0440",
-                "text": "р",
+                "id": "U_0435",
+                "text": "е",
+                "width": "100",
+                "nextlayer": "default",
+                "sk": [
+                  {
+                    "id": "U_0451",
+                    "text": "ё",
+                    "width": "100",
+                    "nextlayer": "default"
+                  }
+                ]
+              },
+              {
+                "id": "U_043D",
+                "text": "н",
+                "width": "100",
                 "nextlayer": "default"
               },
               {
-                "id": "U_043E",
-                "text": "о",
+                "id": "U_04A5",
+                "text": "ҥ",
+                "width": "100",
                 "nextlayer": "default"
               },
               {
-                "id": "U_04E7",
-                "text": "ӧ",
+                "id": "U_0433",
+                "text": "г",
+                "width": "100",
                 "nextlayer": "default"
               },
               {
-                "id": "U_043B",
-                "text": "л",
+                "id": "U_0448",
+                "text": "ш",
+                "width": "100",
                 "nextlayer": "default"
               },
               {
-                "id": "U_0434",
-                "text": "д",
+                "id": "U_0449",
+                "text": "щ",
+                "width": "100",
                 "nextlayer": "default"
               },
               {
-                "id": "U_0458",
-                "text": "ј",
+                "id": "U_0437",
+                "text": "з",
+                "width": "100",
                 "nextlayer": "default"
               },
               {
-                "id": "U_0436",
-                "text": "ж",
-                "nextlayer": "default"
-              },
-              {
-                "id": "U_044D",
-                "text": "э",
+                "id": "U_0445",
+                "text": "х",
+                "width": "100",
                 "nextlayer": "default"
               }
             ]
@@ -154,53 +165,81 @@
             "id": 3,
             "key": [
               {
-                "id": "U_044F",
-                "text": "я",
+                "id": "U_0444",
+                "text": "ф",
+                "width": "100",
                 "nextlayer": "default"
               },
               {
-                "id": "U_0447",
-                "text": "ч",
+                "id": "U_044B",
+                "text": "ы",
+                "width": "100",
                 "nextlayer": "default"
               },
               {
-                "id": "U_0441",
-                "text": "с",
+                "id": "U_0432",
+                "text": "в",
+                "width": "100",
                 "nextlayer": "default"
               },
               {
-                "id": "U_043C",
-                "text": "м",
+                "id": "U_0430",
+                "text": "а",
+                "width": "100",
                 "nextlayer": "default"
               },
               {
-                "id": "U_0438",
-                "text": "и",
+                "id": "U_043F",
+                "text": "п",
+                "width": "100",
                 "nextlayer": "default"
               },
               {
-                "id": "U_0442",
-                "text": "т",
+                "id": "U_0440",
+                "text": "р",
+                "width": "100",
                 "nextlayer": "default"
               },
               {
-                "id": "U_044C",
-                "text": "ь",
+                "id": "U_043E",
+                "text": "о",
+                "width": "100",
                 "nextlayer": "default"
               },
               {
-                "id": "U_0431",
-                "text": "б",
+                "id": "U_04E7",
+                "text": "ӧ",
+                "width": "100",
                 "nextlayer": "default"
               },
               {
-                "id": "U_044E",
-                "text": "ю",
+                "id": "U_043B",
+                "text": "л",
+                "width": "100",
                 "nextlayer": "default"
               },
               {
-                "id": "U_0451",
-                "text": "ё",
+                "id": "U_0434",
+                "text": "д",
+                "width": "100",
+                "nextlayer": "default"
+              },
+              {
+                "id": "U_0458",
+                "text": "ј",
+                "width": "100",
+                "nextlayer": "default"
+              },
+              {
+                "id": "U_0436",
+                "text": "ж",
+                "width": "100",
+                "nextlayer": "default"
+              },
+              {
+                "id": "U_044D",
+                "text": "э",
+                "width": "100",
                 "nextlayer": "default"
               }
             ]
@@ -211,34 +250,117 @@
               {
                 "id": "K_SHIFT",
                 "text": "*Shift*",
+                "width": "200",
                 "sp": "1",
                 "nextlayer": "shift"
               },
               {
-                "id": "K_LOPT",
-                "text": "*Menu*",
-                "sp": "1",
-                "width": "100"
+                "id": "U_044F",
+                "text": "я",
+                "width": "100",
+                "nextlayer": "default"
               },
               {
-                "id": "K_NUMERALS",
-                "text": "123",
-                "sp": "1",
-                "nextlayer": "numeric"
+                "id": "U_0447",
+                "text": "ч",
+                "width": "100",
+                "nextlayer": "default"
               },
               {
-                "id": "K_SPACE",
-                "text": "Алтай тил",
-                "width": "500"
+                "id": "U_0441",
+                "text": "с",
+                "width": "100",
+                "nextlayer": "default"
+              },
+              {
+                "id": "U_043C",
+                "text": "м",
+                "width": "100",
+                "nextlayer": "default"
+              },
+              {
+                "id": "U_0438",
+                "text": "и",
+                "width": "100",
+                "nextlayer": "default"
+              },
+              {
+                "id": "U_0442",
+                "text": "т",
+                "width": "100",
+                "nextlayer": "default"
+              },
+              {
+                "id": "U_044C",
+                "text": "ь",
+                "width": "100",
+                "nextlayer": "default",
+                "sk": [
+                  {
+                    "id": "U_044A",
+                    "text": "ъ",
+                    "width": "100",
+                    "nextlayer": "default"
+                  }
+                ]
+              },
+              {
+                "id": "U_0431",
+                "text": "б",
+                "width": "100",
+                "nextlayer": "default"
+              },
+              {
+                "id": "U_044E",
+                "text": "ю",
+                "width": "100",
+                "nextlayer": "default"
               },
               {
                 "id": "K_BKSP",
                 "text": "*BkSp*",
+                "width": "200",
                 "sp": "1"
+              }
+            ]
+          },
+          {
+            "id": 5,
+            "key": [
+              {
+                "id": "K_NUMERALS",
+                "text": "!#1",
+                "width": "160",
+                "sp": "1",
+                "nextlayer": "numeric"
+              },
+              {
+                "id": "K_LOPT",
+                "text": "*Menu*",
+                "width": "120",
+                "sp": "1"
+              },
+              {
+                "id": "U_002C",
+                "text": ",",
+                "width": "110",
+                "nextlayer": "default"
+              },
+              {
+                "id": "K_SPACE",
+                "text": "Алтайский",
+                "width": "640"
+              },
+              {
+                "id": "U_002E",
+                "text": ".",
+                "width": "110",
+                "nextlayer": "default"
               },
               {
                 "id": "K_ENTER",
                 "text": "*Enter*",
+                "width": "160",
                 "sp": "1"
               }
             ]
@@ -252,74 +374,64 @@
             "id": 1,
             "key": [
               {
-                "id": "U_0419",
-                "text": "Й",
-                "nextlayer": "default"
+                "id": "U_0031",
+                "text": "1",
+                "width": "130",
+                "nextlayer": "shift"
               },
               {
-                "id": "U_0426",
-                "text": "Ц",
-                "nextlayer": "default"
+                "id": "U_0032",
+                "text": "2",
+                "width": "130",
+                "nextlayer": "shift"
               },
               {
-                "id": "U_0423",
-                "text": "У",
-                "nextlayer": "default"
+                "id": "U_0033",
+                "text": "3",
+                "width": "130",
+                "nextlayer": "shift"
               },
               {
-                "id": "U_04F0",
-                "text": "Ӱ",
-                "nextlayer": "default"
+                "id": "U_0034",
+                "text": "4",
+                "width": "130",
+                "nextlayer": "shift"
               },
               {
-                "id": "U_041A",
-                "text": "К",
-                "nextlayer": "default"
+                "id": "U_0035",
+                "text": "5",
+                "width": "130",
+                "nextlayer": "shift"
               },
               {
-                "id": "U_0415",
-                "text": "Е",
-                "nextlayer": "default"
+                "id": "U_0036",
+                "text": "6",
+                "width": "130",
+                "nextlayer": "shift"
               },
               {
-                "id": "U_041D",
-                "text": "Н",
-                "nextlayer": "default"
+                "id": "U_0037",
+                "text": "7",
+                "width": "130",
+                "nextlayer": "shift"
               },
               {
-                "id": "U_04A4",
-                "text": "Ҥ",
-                "nextlayer": "default"
+                "id": "U_0038",
+                "text": "8",
+                "width": "130",
+                "nextlayer": "shift"
               },
               {
-                "id": "U_0413",
-                "text": "Г",
-                "nextlayer": "default"
+                "id": "U_0039",
+                "text": "9",
+                "width": "130",
+                "nextlayer": "shift"
               },
               {
-                "id": "U_0428",
-                "text": "Ш",
-                "nextlayer": "default"
-              },
-              {
-                "id": "U_0429",
-                "text": "Щ",
-                "nextlayer": "default"
-              },
-              {
-                "id": "U_0417",
-                "text": "З",
-                "nextlayer": "default"
-              },
-              {
-                "id": "U_0425",
-                "text": "Х",
-                "nextlayer": "default"
-              },
-              {
-                "id": "U_042A",
-                "text": "Ъ",
-                "nextlayer": "default"
+                "id": "U_0030",
+                "text": "0",
+                "width": "130",
+                "nextlayer": "shift"
               }
             ]
           },
@@ -327,68 +439,89 @@
             "id": 2,
             "key": [
               {
-                "id": "U_0424",
-                "text": "Ф",
+                "id": "U_0419",
+                "text": "Й",
+                "width": "100",
                 "nextlayer": "default"
               },
               {
-                "id": "U_042B",
-                "text": "Ы",
+                "id": "U_0426",
+                "text": "Ц",
+                "width": "100",
                 "nextlayer": "default"
               },
               {
-                "id": "U_0412",
-                "text": "В",
+                "id": "U_0423",
+                "text": "У",
+                "width": "100",
                 "nextlayer": "default"
               },
               {
-                "id": "U_0410",
-                "text": "А",
+                "id": "U_04F0",
+                "text": "Ӱ",
+                "width": "100",
                 "nextlayer": "default"
               },
               {
-                "id": "U_041F",
-                "text": "П",
+                "id": "U_041A",
+                "text": "К",
+                "width": "100",
                 "nextlayer": "default"
               },
               {
-                "id": "U_0420",
-                "text": "Р",
+                "id": "U_0415",
+                "text": "Е",
+                "width": "100",
+                "nextlayer": "default",
+                "sk": [
+                  {
+                    "id": "U_0401",
+                    "text": "Ё",
+                    "width": "100",
+                    "nextlayer": "default"
+                  }
+                ]
+              },
+              {
+                "id": "U_041D",
+                "text": "Н",
+                "width": "100",
                 "nextlayer": "default"
               },
               {
-                "id": "U_041E",
-                "text": "О",
+                "id": "U_04A4",
+                "text": "Ҥ",
+                "width": "100",
                 "nextlayer": "default"
               },
               {
-                "id": "U_04E6",
-                "text": "Ӧ",
+                "id": "U_0413",
+                "text": "Г",
+                "width": "100",
                 "nextlayer": "default"
               },
               {
-                "id": "U_041B",
-                "text": "Л",
+                "id": "U_0428",
+                "text": "Ш",
+                "width": "100",
                 "nextlayer": "default"
               },
               {
-                "id": "U_0414",
-                "text": "Д",
+                "id": "U_0429",
+                "text": "Щ",
+                "width": "100",
                 "nextlayer": "default"
               },
               {
-                "id": "U_0408",
-                "text": "Ј",
+                "id": "U_0417",
+                "text": "З",
+                "width": "100",
                 "nextlayer": "default"
               },
               {
-                "id": "U_0416",
-                "text": "Ж",
-                "nextlayer": "default"
-              },
-              {
-                "id": "U_042D",
-                "text": "Э",
+                "id": "U_0425",
+                "text": "Х",
+                "width": "100",
                 "nextlayer": "default"
               }
             ]
@@ -397,53 +530,81 @@
             "id": 3,
             "key": [
               {
-                "id": "U_042F",
-                "text": "Я",
+                "id": "U_0424",
+                "text": "Ф",
+                "width": "100",
                 "nextlayer": "default"
               },
               {
-                "id": "U_0427",
-                "text": "Ч",
+                "id": "U_042B",
+                "text": "Ы",
+                "width": "100",
                 "nextlayer": "default"
               },
               {
-                "id": "U_0421",
-                "text": "С",
+                "id": "U_0412",
+                "text": "В",
+                "width": "100",
                 "nextlayer": "default"
               },
               {
-                "id": "U_041C",
-                "text": "М",
+                "id": "U_0410",
+                "text": "А",
+                "width": "100",
                 "nextlayer": "default"
               },
               {
-                "id": "U_0418",
-                "text": "И",
+                "id": "U_041F",
+                "text": "П",
+                "width": "100",
                 "nextlayer": "default"
               },
               {
-                "id": "U_0422",
-                "text": "Т",
+                "id": "U_0420",
+                "text": "Р",
+                "width": "100",
                 "nextlayer": "default"
               },
               {
-                "id": "U_042C",
-                "text": "Ь",
+                "id": "U_041E",
+                "text": "О",
+                "width": "100",
                 "nextlayer": "default"
               },
               {
-                "id": "U_0411",
-                "text": "Б",
+                "id": "U_04E6",
+                "text": "Ӧ",
+                "width": "100",
                 "nextlayer": "default"
               },
               {
-                "id": "U_042E",
-                "text": "Ю",
+                "id": "U_041B",
+                "text": "Л",
+                "width": "100",
                 "nextlayer": "default"
               },
               {
-                "id": "U_0401",
-                "text": "Ё",
+                "id": "U_0414",
+                "text": "Д",
+                "width": "100",
+                "nextlayer": "default"
+              },
+              {
+                "id": "U_0408",
+                "text": "Ј",
+                "width": "100",
+                "nextlayer": "default"
+              },
+              {
+                "id": "U_0416",
+                "text": "Ж",
+                "width": "100",
+                "nextlayer": "default"
+              },
+              {
+                "id": "U_042D",
+                "text": "Э",
+                "width": "100",
                 "nextlayer": "default"
               }
             ]
@@ -454,34 +615,117 @@
               {
                 "id": "K_SHIFT",
                 "text": "*Shift*",
+                "width": "200",
                 "sp": "1",
                 "nextlayer": "default"
               },
               {
-                "id": "K_LOPT",
-                "text": "*Menu*",
-                "sp": "1",
-                "width": "100"
+                "id": "U_042F",
+                "text": "Я",
+                "width": "100",
+                "nextlayer": "default"
               },
               {
-                "id": "K_NUMERALS",
-                "text": "123",
-                "sp": "1",
-                "nextlayer": "numeric"
+                "id": "U_0427",
+                "text": "Ч",
+                "width": "100",
+                "nextlayer": "default"
               },
               {
-                "id": "K_SPACE",
-                "text": "Алтай тил",
-                "width": "500"
+                "id": "U_0421",
+                "text": "С",
+                "width": "100",
+                "nextlayer": "default"
+              },
+              {
+                "id": "U_041C",
+                "text": "М",
+                "width": "100",
+                "nextlayer": "default"
+              },
+              {
+                "id": "U_0418",
+                "text": "И",
+                "width": "100",
+                "nextlayer": "default"
+              },
+              {
+                "id": "U_0422",
+                "text": "Т",
+                "width": "100",
+                "nextlayer": "default"
+              },
+              {
+                "id": "U_042C",
+                "text": "Ь",
+                "width": "100",
+                "nextlayer": "default",
+                "sk": [
+                  {
+                    "id": "U_042A",
+                    "text": "Ъ",
+                    "width": "100",
+                    "nextlayer": "default"
+                  }
+                ]
+              },
+              {
+                "id": "U_0411",
+                "text": "Б",
+                "width": "100",
+                "nextlayer": "default"
+              },
+              {
+                "id": "U_042E",
+                "text": "Ю",
+                "width": "100",
+                "nextlayer": "default"
               },
               {
                 "id": "K_BKSP",
                 "text": "*BkSp*",
+                "width": "200",
                 "sp": "1"
+              }
+            ]
+          },
+          {
+            "id": 5,
+            "key": [
+              {
+                "id": "K_NUMERALS",
+                "text": "!#1",
+                "width": "160",
+                "sp": "1",
+                "nextlayer": "numeric"
+              },
+              {
+                "id": "K_LOPT",
+                "text": "*Menu*",
+                "width": "120",
+                "sp": "1"
+              },
+              {
+                "id": "U_002C",
+                "text": ",",
+                "width": "110",
+                "nextlayer": "default"
+              },
+              {
+                "id": "K_SPACE",
+                "text": "Алтайский",
+                "width": "640"
+              },
+              {
+                "id": "U_002E",
+                "text": ".",
+                "width": "110",
+                "nextlayer": "default"
               },
               {
                 "id": "K_ENTER",
                 "text": "*Enter*",
+                "width": "160",
                 "sp": "1"
               }
             ]
