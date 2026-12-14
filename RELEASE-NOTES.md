@@ -1,2 +1,5 @@
-# 1.0.0 candidate
-Preserves tested Windows rules and Android layout from 0.9.2. Adds bilingual installation documentation and test record. Known limitations: Keyman branding and spacebar label, long-press indicators rather than letter hints, equal-height digit row. iOS/macOS/Linux and Android update unverified. Publish as prerelease until build and smoke tests pass and licensing is approved.
+# Altai Keyboard 1.0.0
+
+First public release candidate for the Altai language. Windows and Android device tests and in-place updates confirmed by the project owner. Includes four dedicated Altai letters on mobile, digit row, long-press ё/ъ and desktop Alt input with Caps Lock support.
+
+Known issue WIN-001: Keyman hotkeys can conflict with Windows Left Alt+Shift; see installation guides for the verified workaround. Windows reboot, right Alt, iOS, macOS and Linux remain untested. Keyman controls visual styling and may display registry-derived language labels. Publication awaits license approval.

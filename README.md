@@ -1,4 +1,7 @@
-# Altai Keyboard 1.0.0 — release candidate
-Altai (`alt`), Cyrillic. Keyman desktop and mobile keyboard. Windows 0.9.1 and Android 0.9.2 were tested by the project owner. The 1.0.0 build still requires smoke testing. iOS, macOS and Linux are untested. See INSTALL-RU.md, INSTALL-EN.md and TEST-RESULTS.md. CLDR files are preliminary drafts, not submission-ready. Licensing is pending owner approval.
+# Altai Keyboard 1.0.0
+
+Independent keyboard project for the Altai language (`alt`, Cyrillic). Windows and Android tested by the project owner. Requires Keyman. See INSTALL-RU.md, INSTALL-EN.md, TEST-RESULTS.md and RELEASE-NOTES.md. iOS, macOS and Linux remain untested. CLDR materials are preliminary, not submission-ready. Original project code is licensed under MIT; see LICENSE.
 
 The project uses the name Altai. External language registries may display a different label for the unchanged language code `alt`.
+
+This independent project is not affiliated with, endorsed by, or sponsored by Samsung, Google, Apple or Microsoft. It uses familiar keyboard conventions and Keyman rendering.

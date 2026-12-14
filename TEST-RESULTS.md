@@ -1,2 +1,8 @@
 # Device test record
-Windows 0.9.1: 10/10 user-reported checks passed; left Alt+Shift language switching restored by enabling Windows input language hotkey. Right Alt untested. Android 0.9.2: 13/14 checks passed, including all letters, long presses, punctuation, digits and ergonomics. Clean installation succeeded; in-place update was not attempted. iOS/macOS/Linux untested. 1.0.0 requires a fresh build and smoke tests on Windows and Android, including in-place update. No device test of 1.0.0 is claimed.
+
+User-reported tests: Windows 0.9.1: 10/10 checks passed. Android 0.9.2: 13/14 passed; clean installation succeeded, update not attempted.
+
+## 1.0.0
+Windows: package version 1.0.0 confirmed in Configuration, no duplicate layouts, Alt letters, Caps Lock and Win+Space passed. Left Alt+Shift initially failed because Windows hotkey assignment was reset on Keyman restart. Disabling Keyman hotkeys and restoring Windows Left Alt+Shift resolved the issue after a Keyman restart (WIN-001). Windows reboot and right Alt remain untested.
+
+Android: in-place update from 0.9.2, layout, Altai letters, long presses, other applications and language naming passed. iOS, macOS and Linux untested. No independent device testing is claimed.
