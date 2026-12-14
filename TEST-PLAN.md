@@ -8,3 +8,5 @@
 7. Validate LDML against current upstream DTD/schema and add hardware form before submission. Confirm locale coverage and contributor terms.
 
 Windows v0.8 user report: letters, left Alt, left Alt+Shift, Notepad, Word, Excel, Edge and Yandex (after restart) passed. Right Alt unavailable. Shift digit punctuation failed. Retest v0.9; verify KMP installation and Android/iOS. Start Keyman before applications; restart browser if needed.
+
+Windows v0.9: all 14 planned user tests passed; additional Caps Lock + Alt case issue reported. v0.9.1: test Alt and Alt+Shift with Caps Lock on and off for all four letters, ordinary letters with Caps Lock, punctuation and application regression. Right Alt remains untested.

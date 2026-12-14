@@ -1,5 +1,5 @@
 {
-  "version": "0.9.0",
+  "version": "0.9.1",
   "status": "draft",
   "language": "alt",
   "script": "Cyrl",
@@ -105,7 +105,7 @@
     "@#%&*()-+",
     ".,!?;:\"«»/"
   ],
-  "desktop_modifier": "Alt (left or right), Shift for uppercase; runtime verification required",
+  "desktop_modifier": "Alt (left or right); uppercase when Caps Lock XOR Shift; runtime verification required",
   "desktop_shift_digits": {
     "1": "!",
     "2": "\"",

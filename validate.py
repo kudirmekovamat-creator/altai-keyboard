@@ -33,8 +33,8 @@ for name in ('default','shift'):
 rulemap=dict(rules)
 for key,c in a['desktop_altgr'].items():
  for alt in ('LALT','RALT'):
-  assert chr(int(rulemap[f'{alt} K_{key}'],16))==c
-  assert chr(int(rulemap[f'SHIFT {alt} K_{key}'],16))==c.upper()
+  assert chr(int(rulemap[f'{alt} NCAPS K_{key}'],16))==c
+  assert chr(int(rulemap[f'SHIFT {alt} NCAPS K_{key}'],16))==c.upper()
 print('PASS: exact three letter rows and both Alt modifier mappings (static only).')
 
 for digit, symbol in zip('1234567890', '!"№;%:?*()'):
@@ -43,3 +43,11 @@ for key, symbol in [('SHIFT K_HYPHEN','_'),('SHIFT K_EQUAL','+'),('K_BKSLASH',ch
  assert chr(int(rulemap[key],16)) == symbol
 ET.parse(p/'keyman/source/altai.kps')
 print('PASS: Russian shifted digit mappings and package XML well-formedness (not schema validation).')
+
+for key,c in a['desktop_altgr'].items():
+ for alt in ('LALT','RALT'):
+  for caps in (False,True):
+   for shift in (False,True):
+    rule=('SHIFT ' if shift else '')+alt+(' CAPS ' if caps else ' NCAPS ')+'K_'+key
+    assert chr(int(rulemap[rule],16))==(c.upper() if caps != shift else c)
+print('PASS: all 32 explicit Alt/Caps/Shift mappings (static only).')
