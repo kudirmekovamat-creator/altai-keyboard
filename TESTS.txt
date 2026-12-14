@@ -1,5 +1,6 @@
 PASS: alphabet, touch layers, switch references, XML well-formedness. No compiler or schema validation.
 PASS: hardware rule coverage, unique hardware rules, touch Unicode IDs and NFC.
 PASS: exact three letter rows and both Alt modifier mappings (static only).
+PASS: Russian shifted digit mappings and package XML well-formedness (not schema validation).
 
-Not tested: Keyman compilation, Windows shortcuts, mobile devices, CLDR schema.
+Not tested locally: compiler, KMP schema/build, GitHub Actions, runtime v0.9, CLDR schema.

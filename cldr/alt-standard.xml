@@ -1,6 +1,6 @@
 <?xml version='1.0' encoding='utf-8'?>
 <keyboard3 locale="alt" conformsTo="49" xmlns="https://schemas.unicode.org/cldr/49/keyboard3">
-  <version number="0.8.0" />
+  <version number="0.9.0" />
   <info name="Southern Altai (Community draft)" layout="altai" indicator="ALT" />
   <keys>
     <key id="to-shift" layerId="shift" />

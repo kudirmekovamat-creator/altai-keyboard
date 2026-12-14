@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Package>
+  <System><KeymanDeveloperVersion>18.0.255.0</KeymanDeveloperVersion><FileVersion>7.0</FileVersion></System>
+  <Options><WelcomeFile>welcome.htm</WelcomeFile></Options>
+  <Info><Name URL="">Altai Keyboard</Name><Version URL="">0.9.0</Version></Info>
+  <Files>
+    <File><Name>altai.kmx</Name><Description>Keyboard Altai</Description><CopyLocation>0</CopyLocation><FileType>.kmx</FileType></File>
+    <File><Name>altai.js</Name><Description>Mobile keyboard</Description><CopyLocation>0</CopyLocation><FileType>.js</FileType></File>
+    <File><Name>welcome.htm</Name><Description>Welcome</Description><CopyLocation>0</CopyLocation><FileType>.htm</FileType></File>
+  </Files>
+  <Keyboards><Keyboard><Name>Altai Keyboard</Name><ID>altai</ID><Version>0.9.0</Version><Languages><Language ID="alt">Southern Altai</Language></Languages></Keyboard></Keyboards>
+</Package>

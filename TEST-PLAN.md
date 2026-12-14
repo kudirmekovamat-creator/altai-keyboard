@@ -6,3 +6,5 @@
 5. Test hardware Left and Right Alt + L/Y/J/E and Shift variants; verify ordinary Russian keys and punctuation.
 6. Obtain native-speaker review of alphabet, layout and terminology. Record device, OS, Keyman version, result and issue.
 7. Validate LDML against current upstream DTD/schema and add hardware form before submission. Confirm locale coverage and contributor terms.
+
+Windows v0.8 user report: letters, left Alt, left Alt+Shift, Notepad, Word, Excel, Edge and Yandex (after restart) passed. Right Alt unavailable. Shift digit punctuation failed. Retest v0.9; verify KMP installation and Android/iOS. Start Keyman before applications; restart browser if needed.

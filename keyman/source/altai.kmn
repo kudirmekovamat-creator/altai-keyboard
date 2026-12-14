@@ -1,5 +1,5 @@
 store(&VERSION) "10.0"
-store(&KEYBOARDVERSION) "0.8.0"
+store(&KEYBOARDVERSION) "0.9.0"
 store(&NAME) "Altai Keyboard"
 store(&TARGETS) "any"
 store(&LAYOUTFILE) "altai.keyman-touch-layout"
@@ -90,3 +90,18 @@ group(main) using keys
 
 + [K_SLASH] > U+002E
 + [SHIFT K_SLASH] > U+002C
+
++ [SHIFT K_1] > U+0021
++ [SHIFT K_2] > U+0022
++ [SHIFT K_3] > U+2116
++ [SHIFT K_4] > U+003B
++ [SHIFT K_5] > U+0025
++ [SHIFT K_6] > U+003A
++ [SHIFT K_7] > U+003F
++ [SHIFT K_8] > U+002A
++ [SHIFT K_9] > U+0028
++ [SHIFT K_0] > U+0029
++ [SHIFT K_HYPHEN] > U+005F
++ [SHIFT K_EQUAL] > U+002B
++ [K_BKSLASH] > U+005C
++ [SHIFT K_BKSLASH] > U+002F

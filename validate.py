@@ -36,3 +36,10 @@ for key,c in a['desktop_altgr'].items():
   assert chr(int(rulemap[f'{alt} K_{key}'],16))==c
   assert chr(int(rulemap[f'SHIFT {alt} K_{key}'],16))==c.upper()
 print('PASS: exact three letter rows and both Alt modifier mappings (static only).')
+
+for digit, symbol in zip('1234567890', '!"№;%:?*()'):
+ assert chr(int(rulemap[f'SHIFT K_{digit}'],16)) == symbol
+for key, symbol in [('SHIFT K_HYPHEN','_'),('SHIFT K_EQUAL','+'),('K_BKSLASH',chr(92)),('SHIFT K_BKSLASH','/')]:
+ assert chr(int(rulemap[key],16)) == symbol
+ET.parse(p/'keyman/source/altai.kps')
+print('PASS: Russian shifted digit mappings and package XML well-formedness (not schema validation).')
