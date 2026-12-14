@@ -1,0 +1,5 @@
+PASS: alphabet, touch layers, switch references, XML well-formedness. No compiler or schema validation.
+PASS: hardware rule coverage, unique hardware rules, touch Unicode IDs and NFC.
+PASS: exact three letter rows and both Alt modifier mappings (static only).
+
+Not tested: Keyman compilation, Windows shortcuts, mobile devices, CLDR schema.

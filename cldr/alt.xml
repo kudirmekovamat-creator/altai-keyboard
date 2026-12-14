@@ -1,0 +1,10 @@
+<?xml version='1.0' encoding='utf-8'?>
+<ldml>
+  <identity>
+    <version number="$Revision$" />
+    <language type="alt" />
+  </identity>
+  <characters>
+    <exemplarCharacters>[а б в г д е ё ж з и й ј к л м н ҥ о ӧ п р с т у ӱ ф х ц ч ш щ ъ ы ь э ю я]</exemplarCharacters>
+  </characters>
+</ldml>

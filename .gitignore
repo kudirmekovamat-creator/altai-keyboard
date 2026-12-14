@@ -1,0 +1,4 @@
+build/
+*.kmp
+*.kmx
+__pycache__/

@@ -1,0 +1,92 @@
+store(&VERSION) "10.0"
+store(&KEYBOARDVERSION) "0.8.0"
+store(&NAME) "Altai Keyboard"
+store(&TARGETS) "any"
+store(&LAYOUTFILE) "altai.keyman-touch-layout"
+begin Unicode > use(main)
+group(main) using keys
++ [K_Q] > U+0439
++ [SHIFT K_Q] > U+0419
++ [K_W] > U+0446
++ [SHIFT K_W] > U+0426
++ [K_E] > U+0443
++ [SHIFT K_E] > U+0423
++ [K_R] > U+043A
++ [SHIFT K_R] > U+041A
++ [K_T] > U+0435
++ [SHIFT K_T] > U+0415
++ [K_Y] > U+043D
++ [SHIFT K_Y] > U+041D
++ [K_U] > U+0433
++ [SHIFT K_U] > U+0413
++ [K_I] > U+0448
++ [SHIFT K_I] > U+0428
++ [K_O] > U+0449
++ [SHIFT K_O] > U+0429
++ [K_P] > U+0437
++ [SHIFT K_P] > U+0417
++ [K_LBRKT] > U+0445
++ [SHIFT K_LBRKT] > U+0425
++ [K_RBRKT] > U+044A
++ [SHIFT K_RBRKT] > U+042A
++ [K_A] > U+0444
++ [SHIFT K_A] > U+0424
++ [K_S] > U+044B
++ [SHIFT K_S] > U+042B
++ [K_D] > U+0432
++ [SHIFT K_D] > U+0412
++ [K_F] > U+0430
++ [SHIFT K_F] > U+0410
++ [K_G] > U+043F
++ [SHIFT K_G] > U+041F
++ [K_H] > U+0440
++ [SHIFT K_H] > U+0420
++ [K_J] > U+043E
++ [SHIFT K_J] > U+041E
++ [K_K] > U+043B
++ [SHIFT K_K] > U+041B
++ [K_L] > U+0434
++ [SHIFT K_L] > U+0414
++ [K_COLON] > U+0436
++ [SHIFT K_COLON] > U+0416
++ [K_QUOTE] > U+044D
++ [SHIFT K_QUOTE] > U+042D
++ [K_Z] > U+044F
++ [SHIFT K_Z] > U+042F
++ [K_X] > U+0447
++ [SHIFT K_X] > U+0427
++ [K_C] > U+0441
++ [SHIFT K_C] > U+0421
++ [K_V] > U+043C
++ [SHIFT K_V] > U+041C
++ [K_B] > U+0438
++ [SHIFT K_B] > U+0418
++ [K_N] > U+0442
++ [SHIFT K_N] > U+0422
++ [K_M] > U+044C
++ [SHIFT K_M] > U+042C
++ [K_COMMA] > U+0431
++ [SHIFT K_COMMA] > U+0411
++ [K_PERIOD] > U+044E
++ [SHIFT K_PERIOD] > U+042E
++ [K_BKQUOTE] > U+0451
++ [SHIFT K_BKQUOTE] > U+0401
++ [RALT K_L] > U+0458
++ [LALT K_L] > U+0458
++ [SHIFT RALT K_L] > U+0408
++ [SHIFT LALT K_L] > U+0408
++ [RALT K_Y] > U+04A5
++ [LALT K_Y] > U+04A5
++ [SHIFT RALT K_Y] > U+04A4
++ [SHIFT LALT K_Y] > U+04A4
++ [RALT K_J] > U+04E7
++ [LALT K_J] > U+04E7
++ [SHIFT RALT K_J] > U+04E6
++ [SHIFT LALT K_J] > U+04E6
++ [RALT K_E] > U+04F1
++ [LALT K_E] > U+04F1
++ [SHIFT RALT K_E] > U+04F0
++ [SHIFT LALT K_E] > U+04F0
+
++ [K_SLASH] > U+002E
++ [SHIFT K_SLASH] > U+002C

@@ -1,0 +1,38 @@
+from pathlib import Path
+import json, xml.etree.ElementTree as ET
+p=Path(__file__).parent
+a=json.loads((p/'layout.json').read_text()); letters=set(a['alphabet']); assert len(letters)==37
+assert set(sum(a['touch_rows'],[]))==letters
+j=json.loads((p/'keyman/source/altai.keyman-touch-layout').read_text())
+layers={l['id']:l for l in j['phone']['layer']}
+for name,expected in [('default',letters),('shift',{x.upper() for x in letters}),('numeric',set('0123456789'))]:
+ keys=[k for r in layers[name]['row'] for k in r['key']]; assert expected <= {k.get('text') for k in keys}
+ assert all(k.get('nextlayer',name) in layers for k in keys)
+ assert any(k['id']=='K_LOPT' for k in keys)
+for f in (p/'cldr').glob('*.xml'): ET.parse(f)
+print('PASS: alphabet, touch layers, switch references, XML well-formedness. No compiler or schema validation.')
+
+import re, unicodedata
+kmn=(p/'keyman/source/altai.kmn').read_text()
+rules=re.findall(r'^\+ \[([^]]+)\] > U\+([0-9A-F]+)$',kmn,re.M)
+assert len({key for key,code in rules})==len(rules), 'Duplicate hardware rule'
+outputs={chr(int(code,16)) for key,code in rules}
+assert letters | {c.upper() for c in letters} <= outputs
+for layer in layers.values():
+ for row in layer['row']:
+  for key in row['key']:
+   if key['id'].startswith('U_'):
+    assert chr(int(key['id'][2:],16))==key['text']
+    assert unicodedata.normalize('NFC',key['text'])==key['text']
+print('PASS: hardware rule coverage, unique hardware rules, touch Unicode IDs and NFC.')
+expected_rows=['йцуӱкенҥгшщзхъ','фывапроӧлдјжэ','ячсмитьбюё']
+assert [''.join(r) for r in a['touch_rows']]==expected_rows
+for name in ('default','shift'):
+ actual=[''.join(k['text'] for k in r['key']) for r in layers[name]['row'][:-1]]
+ assert actual==[r.upper() if name=='shift' else r for r in expected_rows]
+rulemap=dict(rules)
+for key,c in a['desktop_altgr'].items():
+ for alt in ('LALT','RALT'):
+  assert chr(int(rulemap[f'{alt} K_{key}'],16))==c
+  assert chr(int(rulemap[f'SHIFT {alt} K_{key}'],16))==c.upper()
+print('PASS: exact three letter rows and both Alt modifier mappings (static only).')

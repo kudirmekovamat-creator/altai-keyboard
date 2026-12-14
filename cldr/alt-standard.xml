@@ -1,0 +1,182 @@
+<?xml version='1.0' encoding='utf-8'?>
+<keyboard3 locale="alt" conformsTo="49" xmlns="https://schemas.unicode.org/cldr/49/keyboard3">
+  <version number="0.8.0" />
+  <info name="Southern Altai (Community draft)" layout="altai" indicator="ALT" />
+  <keys>
+    <key id="to-shift" layerId="shift" />
+    <key id="to-base" layerId="base" />
+    <key id="to-num" layerId="numeric" />
+    <key id="u0451" output="ё" />
+    <key id="u0031" output="1" />
+    <key id="u0032" output="2" />
+    <key id="u0033" output="3" />
+    <key id="u0034" output="4" />
+    <key id="u0035" output="5" />
+    <key id="u0036" output="6" />
+    <key id="u0037" output="7" />
+    <key id="u0038" output="8" />
+    <key id="u0039" output="9" />
+    <key id="u0030" output="0" />
+    <key id="u002d" output="-" />
+    <key id="u003d" output="=" />
+    <key id="u0439" output="й" />
+    <key id="u0446" output="ц" />
+    <key id="u0443" output="у" />
+    <key id="u043a" output="к" />
+    <key id="u0435" output="е" />
+    <key id="u043d" output="н" />
+    <key id="u0433" output="г" />
+    <key id="u0448" output="ш" />
+    <key id="u0449" output="щ" />
+    <key id="u0437" output="з" />
+    <key id="u0445" output="х" />
+    <key id="u044a" output="ъ" />
+    <key id="u005c" output="\" />
+    <key id="u0444" output="ф" />
+    <key id="u044b" output="ы" />
+    <key id="u0432" output="в" />
+    <key id="u0430" output="а" />
+    <key id="u043f" output="п" />
+    <key id="u0440" output="р" />
+    <key id="u043e" output="о" />
+    <key id="u043b" output="л" />
+    <key id="u0434" output="д" />
+    <key id="u0436" output="ж" />
+    <key id="u044d" output="э" />
+    <key id="u044f" output="я" />
+    <key id="u0447" output="ч" />
+    <key id="u0441" output="с" />
+    <key id="u043c" output="м" />
+    <key id="u0438" output="и" />
+    <key id="u0442" output="т" />
+    <key id="u044c" output="ь" />
+    <key id="u0431" output="б" />
+    <key id="u044e" output="ю" />
+    <key id="u002e" output="." />
+    <key id="u0020" output=" " />
+    <key id="u0401" output="Ё" />
+    <key id="u0021" output="!" />
+    <key id="u0022" output="&quot;" />
+    <key id="u2116" output="№" />
+    <key id="u003b" output=";" />
+    <key id="u0025" output="%" />
+    <key id="u003a" output=":" />
+    <key id="u003f" output="?" />
+    <key id="u002a" output="*" />
+    <key id="u0028" output="(" />
+    <key id="u0029" output=")" />
+    <key id="u005f" output="_" />
+    <key id="u002b" output="+" />
+    <key id="u0419" output="Й" />
+    <key id="u0426" output="Ц" />
+    <key id="u0423" output="У" />
+    <key id="u041a" output="К" />
+    <key id="u0415" output="Е" />
+    <key id="u041d" output="Н" />
+    <key id="u0413" output="Г" />
+    <key id="u0428" output="Ш" />
+    <key id="u0429" output="Щ" />
+    <key id="u0417" output="З" />
+    <key id="u0425" output="Х" />
+    <key id="u042a" output="Ъ" />
+    <key id="u002f" output="/" />
+    <key id="u0424" output="Ф" />
+    <key id="u042b" output="Ы" />
+    <key id="u0412" output="В" />
+    <key id="u0410" output="А" />
+    <key id="u041f" output="П" />
+    <key id="u0420" output="Р" />
+    <key id="u041e" output="О" />
+    <key id="u041b" output="Л" />
+    <key id="u0414" output="Д" />
+    <key id="u0416" output="Ж" />
+    <key id="u042d" output="Э" />
+    <key id="u042f" output="Я" />
+    <key id="u0427" output="Ч" />
+    <key id="u0421" output="С" />
+    <key id="u041c" output="М" />
+    <key id="u0418" output="И" />
+    <key id="u0422" output="Т" />
+    <key id="u042c" output="Ь" />
+    <key id="u0411" output="Б" />
+    <key id="u042e" output="Ю" />
+    <key id="u002c" output="," />
+    <key id="u04f1" output="ӱ" />
+    <key id="u04a5" output="ҥ" />
+    <key id="u04e7" output="ӧ" />
+    <key id="u0458" output="ј" />
+    <key id="u04f0" output="Ӱ" />
+    <key id="u04a4" output="Ҥ" />
+    <key id="u04e6" output="Ӧ" />
+    <key id="u0408" output="Ј" />
+    <key id="u0040" output="@" />
+    <key id="u0023" output="#" />
+    <key id="u0026" output="&amp;" />
+    <key id="u00ab" output="«" />
+    <key id="u00bb" output="»" />
+  </keys>
+  <layers formId="us">
+    <layer modifiers="none">
+      <row keys="u0451 u0031 u0032 u0033 u0034 u0035 u0036 u0037 u0038 u0039 u0030 u002d u003d" />
+      <row keys="u0439 u0446 u0443 u043a u0435 u043d u0433 u0448 u0449 u0437 u0445 u044a u005c" />
+      <row keys="u0444 u044b u0432 u0430 u043f u0440 u043e u043b u0434 u0436 u044d" />
+      <row keys="u044f u0447 u0441 u043c u0438 u0442 u044c u0431 u044e u002e" />
+      <row keys="u0020" />
+    </layer>
+    <layer modifiers="shift">
+      <row keys="u0401 u0021 u0022 u2116 u003b u0025 u003a u003f u002a u0028 u0029 u005f u002b" />
+      <row keys="u0419 u0426 u0423 u041a u0415 u041d u0413 u0428 u0429 u0417 u0425 u042a u002f" />
+      <row keys="u0424 u042b u0412 u0410 u041f u0420 u041e u041b u0414 u0416 u042d" />
+      <row keys="u042f u0427 u0421 u041c u0418 u0422 u042c u0411 u042e u002c" />
+      <row keys="u0020" />
+    </layer>
+    <layer modifiers="altR">
+      <row keys="u0451 u0031 u0032 u0033 u0034 u0035 u0036 u0037 u0038 u0039 u0030 u002d u003d" />
+      <row keys="u0439 u0446 u04f1 u043a u0435 u04a5 u0433 u0448 u0449 u0437 u0445 u044a u005c" />
+      <row keys="u0444 u044b u0432 u0430 u043f u0440 u04e7 u043b u0458 u0436 u044d" />
+      <row keys="u044f u0447 u0441 u043c u0438 u0442 u044c u0431 u044e u002e" />
+      <row keys="u0020" />
+    </layer>
+    <layer modifiers="altL">
+      <row keys="u0451 u0031 u0032 u0033 u0034 u0035 u0036 u0037 u0038 u0039 u0030 u002d u003d" />
+      <row keys="u0439 u0446 u04f1 u043a u0435 u04a5 u0433 u0448 u0449 u0437 u0445 u044a u005c" />
+      <row keys="u0444 u044b u0432 u0430 u043f u0440 u04e7 u043b u0458 u0436 u044d" />
+      <row keys="u044f u0447 u0441 u043c u0438 u0442 u044c u0431 u044e u002e" />
+      <row keys="u0020" />
+    </layer>
+    <layer modifiers="altR shift">
+      <row keys="u0401 u0021 u0022 u2116 u003b u0025 u003a u003f u002a u0028 u0029 u005f u002b" />
+      <row keys="u0419 u0426 u04f0 u041a u0415 u04a4 u0413 u0428 u0429 u0417 u0425 u042a u002f" />
+      <row keys="u0424 u042b u0412 u0410 u041f u0420 u04e6 u041b u0408 u0416 u042d" />
+      <row keys="u042f u0427 u0421 u041c u0418 u0422 u042c u0411 u042e u002c" />
+      <row keys="u0020" />
+    </layer>
+    <layer modifiers="altL shift">
+      <row keys="u0401 u0021 u0022 u2116 u003b u0025 u003a u003f u002a u0028 u0029 u005f u002b" />
+      <row keys="u0419 u0426 u04f0 u041a u0415 u04a4 u0413 u0428 u0429 u0417 u0425 u042a u002f" />
+      <row keys="u0424 u042b u0412 u0410 u041f u0420 u04e6 u041b u0408 u0416 u042d" />
+      <row keys="u042f u0427 u0421 u041c u0418 u0422 u042c u0411 u042e u002c" />
+      <row keys="u0020" />
+    </layer>
+  </layers>
+  <layers formId="touch">
+    <layer id="base">
+      <row keys="u0439 u0446 u0443 u04f1 u043a u0435 u043d u04a5 u0433 u0448 u0449 u0437 u0445 u044a" />
+      <row keys="u0444 u044b u0432 u0430 u043f u0440 u043e u04e7 u043b u0434 u0458 u0436 u044d" />
+      <row keys="u044f u0447 u0441 u043c u0438 u0442 u044c u0431 u044e u0451" />
+      <row keys="to-shift u0020 to-num" />
+    </layer>
+    <layer id="shift">
+      <row keys="u0419 u0426 u0423 u04f0 u041a u0415 u041d u04a4 u0413 u0428 u0429 u0417 u0425 u042a" />
+      <row keys="u0424 u042b u0412 u0410 u041f u0420 u041e u04e6 u041b u0414 u0408 u0416 u042d" />
+      <row keys="u042f u0427 u0421 u041c u0418 u0422 u042c u0411 u042e u0401" />
+      <row keys="to-base u0020 to-num" />
+    </layer>
+    <layer id="numeric">
+      <row keys="u0031 u0032 u0033 u0034 u0035 u0036 u0037 u0038 u0039 u0030" />
+      <row keys="u0040 u0023 u0025 u0026 u002a u0028 u0029 u002d u002b" />
+      <row keys="u002e u002c u0021 u003f u003b u003a u0022 u00ab u00bb u002f" />
+      <row keys="to-base u0020" />
+    </layer>
+  </layers>
+</keyboard3>
