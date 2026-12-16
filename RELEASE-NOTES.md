@@ -1,5 +1,5 @@
-# Altai Keyboard v1.0.4
+# Altai Keyboard v1.0.5
 
-Mobile Shift now cycles through lowercase, single uppercase and Caps Lock without a time limit between taps. Windows layout retained. Tested by the project author on Windows and Android. If Caps Lock misbehaves after updating on Windows, restart and retest. MIT license. Other platforms remain untested.
+Long-press Е/Ь and release without moving your finger to enter Ё/Ъ in lowercase, Shift or Caps Lock mode. Retains sequential mobile Shift/Caps Lock and the Windows layout. Local tests: Android 10/10, Windows 11/11 including reboot. GitHub build acceptance pending. MIT license.
 
-Includes all 37 Altai letters, dedicated mobile keys for ј, ҥ, ӧ and ӱ, a digit row, long-press ё/ъ and desktop Alt input. Known issue WIN-001: Keyman hotkeys can conflict with Windows Left Alt+Shift; see installation guides. Windows reboot resolved the reported Caps Lock malfunction; its cause is unknown. Right Alt, iOS, macOS, Linux and Web remain untested. Keyman may display registry-derived language labels.
+Supports all 37 Altai letters. Right Alt hardware, iOS, macOS, Linux and Web remain untested. Keyman may display registry-derived language labels. See installation guides for Windows hotkey conflicts.

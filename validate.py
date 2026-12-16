@@ -13,7 +13,7 @@ for f in (p/'cldr').glob('*.xml'): ET.parse(f)
 print('PASS: alphabet, touch layers, switch references, XML well-formedness. No compiler or schema validation.')
 
 import re, unicodedata
-kmn=(p/'keyman/source/altai.kmn').read_text()
+kmn=(p/'keyman/source/altai.kmn').read_text(encoding='utf-8-sig')
 rules=re.findall(r'^\+ \[([^]]+)\] > U\+([0-9A-F]+)$',kmn,re.M)
 assert len({key for key,code in rules})==len(rules), 'Duplicate hardware rule'
 outputs={chr(int(code,16)) for key,code in rules}
@@ -62,3 +62,12 @@ print('PASS: all 32 explicit Alt/Caps/Shift mappings (static only).')
 for name, target in [("default","shift"),("shift","caps"),("caps","default")]:
  keys=[k for r in layers[name]["row"] for k in r["key"]]
  assert any(k.get("nextlayer")==target and k["id"].startswith("K_SHIFT") for k in keys), (name,target)
+
+for name, pairs, target in [('default', {'е':'ё','ь':'ъ'}, 'default'), ('shift', {'Е':'Ё','Ь':'Ъ'}, 'default'), ('caps', {'Е':'Ё','Ь':'Ъ'}, 'caps')]:
+    keys = [k for r in layers[name]['row'] for k in r['key']]
+    for letter, expected in pairs.items():
+        key = next(k for k in keys if k.get('text') == letter)
+        assert len(key['sk']) == 1
+        sub = key['sk'][0]
+        assert sub['text'] == expected and sub.get('default') is True and sub['nextlayer'] == target
+print('PASS: all six default long-press selections and case transitions.')
