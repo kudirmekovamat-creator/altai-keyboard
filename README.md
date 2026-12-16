@@ -1,7 +1,11 @@
-# Altai Keyboard 1.0.0
+# Altai Keyboard — Алтайская клавиатура
 
-Independent keyboard project for the Altai language (`alt`, Cyrillic). Windows and Android tested by the project owner. Requires Keyman. See INSTALL-RU.md, INSTALL-EN.md, TEST-RESULTS.md and RELEASE-NOTES.md. iOS, macOS and Linux remain untested. CLDR materials are preliminary, not submission-ready. Original project code is licensed under MIT; see LICENSE.
+Version 1.0.4. Independent MIT-licensed keyboard for the Altai language (ISO 639-3 / BCP 47: `alt`). Supports all 37 Cyrillic letters, including Ј ј, Ҥ ҥ, Ӧ ӧ, Ӱ ӱ.
 
-The project uses the name Altai. External language registries may display a different label for the unchanged language code `alt`.
+Tested with Keyman on Windows and Android. Other Keyman platforms have not been tested. This is not a native OS keyboard.
 
-This independent project is not affiliated with, endorsed by, or sponsored by Samsung, Google, Apple or Microsoft. It uses familiar keyboard conventions and Keyman rendering.
+Desktop: Russian-based layout; Alt + physical L/Y/J/E produces ј/ҥ/ӧ/ӱ. Shift and Caps Lock control case. Android: Shift cycles lowercase → one uppercase letter → persistent uppercase → lowercase, without a timing requirement.
+
+[Russian installation guide](INSTALL-RU.md) · [English installation guide](INSTALL-EN.md) · [Test results](TEST-RESULTS.md) · [History](HISTORY.md) · [MIT license](LICENSE.md)
+
+Official Keyman catalog submission is pending.

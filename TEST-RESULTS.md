@@ -1,8 +1,9 @@
-# Device test record
+# Test results — 2026-12-16
 
-User-reported tests: Windows 0.9.1: 10/10 checks passed. Android 0.9.2: 13/14 passed; clean installation succeeded, update not attempted.
+User-reported manual tests, not independent runtime certification.
 
-## 1.0.0
-Windows: package version 1.0.0 confirmed in Configuration, no duplicate layouts, Alt letters, Caps Lock and Win+Space passed. Left Alt+Shift initially failed because Windows hotkey assignment was reset on Keyman restart. Disabling Keyman hotkeys and restoring Windows Left Alt+Shift resolved the issue after a Keyman restart (WIN-001). Windows reboot and right Alt remain untested.
-
-Android: in-place update from 0.9.2, layout, Altai letters, long presses, other applications and language naming passed. iOS, macOS and Linux untested. No independent device testing is claimed.
+- Android 1.0.3: 14/14 checks passed (upgrade, duplicate check, letters, Shift, Caps Lock, long press, punctuation, switching, appearance, stability).
+- Android 1.0.4: 10/10 targeted checks passed (single Shift, automatic return, second tap after 1 and 10 seconds, quick double tap, persistent uppercase, extra letters, third tap, repeated cycle, appearance). Full regression suite not repeated.
+- Windows 1.0.4: 7/10 initially confirmed. Caps Lock malfunctioned; after reboot user reported all functions working, including the requested follow-up checks. Root cause unknown.
+- Right Alt not separately verified on hardware. iOS, macOS, Linux and Web not tested.
+- Updated documentation package requires rebuild and smoke test before release.

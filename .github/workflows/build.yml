@@ -13,13 +13,16 @@ jobs:
       - run: python3 validate.py
       - run: npm install -g @keymanapp/kmc@18.0.255
       - run: kmc build keyman/source/altai.kmn
-      - run: test -s keyman/source/altai.kmx && test -s keyman/source/altai.js
+      - run: |
+          mkdir -p keyman/build
+          mv keyman/source/altai.kmx keyman/source/altai.js keyman/build/
+          test -s keyman/build/altai.kmx && test -s keyman/build/altai.js
       - uses: actions/upload-artifact@v5
         with:
           name: altai-compiled
           path: |
-            keyman/source/altai.kmx
-            keyman/source/altai.js
+            keyman/build/altai.kmx
+            keyman/build/altai.js
           if-no-files-found: error
       - run: kmc build keyman/source/altai.kps
       - run: test -s keyman/source/altai.kmp

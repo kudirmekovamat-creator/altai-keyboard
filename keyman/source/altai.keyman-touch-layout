@@ -614,10 +614,10 @@
             "key": [
               {
                 "id": "K_SHIFT",
-                "text": "*Shift*",
+                "text": "*Shifted*",
                 "width": "200",
                 "sp": "1",
-                "nextlayer": "default"
+                "nextlayer": "caps"
               },
               {
                 "id": "U_042F",
@@ -721,6 +721,371 @@
                 "text": ".",
                 "width": "110",
                 "nextlayer": "default"
+              },
+              {
+                "id": "K_ENTER",
+                "text": "*Enter*",
+                "width": "160",
+                "sp": "1"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "caps",
+        "row": [
+          {
+            "id": 1,
+            "key": [
+              {
+                "id": "U_0031",
+                "text": "1",
+                "width": "130",
+                "nextlayer": "caps"
+              },
+              {
+                "id": "U_0032",
+                "text": "2",
+                "width": "130",
+                "nextlayer": "caps"
+              },
+              {
+                "id": "U_0033",
+                "text": "3",
+                "width": "130",
+                "nextlayer": "caps"
+              },
+              {
+                "id": "U_0034",
+                "text": "4",
+                "width": "130",
+                "nextlayer": "caps"
+              },
+              {
+                "id": "U_0035",
+                "text": "5",
+                "width": "130",
+                "nextlayer": "caps"
+              },
+              {
+                "id": "U_0036",
+                "text": "6",
+                "width": "130",
+                "nextlayer": "caps"
+              },
+              {
+                "id": "U_0037",
+                "text": "7",
+                "width": "130",
+                "nextlayer": "caps"
+              },
+              {
+                "id": "U_0038",
+                "text": "8",
+                "width": "130",
+                "nextlayer": "caps"
+              },
+              {
+                "id": "U_0039",
+                "text": "9",
+                "width": "130",
+                "nextlayer": "caps"
+              },
+              {
+                "id": "U_0030",
+                "text": "0",
+                "width": "130",
+                "nextlayer": "caps"
+              }
+            ]
+          },
+          {
+            "id": 2,
+            "key": [
+              {
+                "id": "U_0419",
+                "text": "Й",
+                "width": "100",
+                "nextlayer": "caps"
+              },
+              {
+                "id": "U_0426",
+                "text": "Ц",
+                "width": "100",
+                "nextlayer": "caps"
+              },
+              {
+                "id": "U_0423",
+                "text": "У",
+                "width": "100",
+                "nextlayer": "caps"
+              },
+              {
+                "id": "U_04F0",
+                "text": "Ӱ",
+                "width": "100",
+                "nextlayer": "caps"
+              },
+              {
+                "id": "U_041A",
+                "text": "К",
+                "width": "100",
+                "nextlayer": "caps"
+              },
+              {
+                "id": "U_0415",
+                "text": "Е",
+                "width": "100",
+                "nextlayer": "caps",
+                "sk": [
+                  {
+                    "id": "U_0401",
+                    "text": "Ё",
+                    "width": "100",
+                    "nextlayer": "caps"
+                  }
+                ]
+              },
+              {
+                "id": "U_041D",
+                "text": "Н",
+                "width": "100",
+                "nextlayer": "caps"
+              },
+              {
+                "id": "U_04A4",
+                "text": "Ҥ",
+                "width": "100",
+                "nextlayer": "caps"
+              },
+              {
+                "id": "U_0413",
+                "text": "Г",
+                "width": "100",
+                "nextlayer": "caps"
+              },
+              {
+                "id": "U_0428",
+                "text": "Ш",
+                "width": "100",
+                "nextlayer": "caps"
+              },
+              {
+                "id": "U_0429",
+                "text": "Щ",
+                "width": "100",
+                "nextlayer": "caps"
+              },
+              {
+                "id": "U_0417",
+                "text": "З",
+                "width": "100",
+                "nextlayer": "caps"
+              },
+              {
+                "id": "U_0425",
+                "text": "Х",
+                "width": "100",
+                "nextlayer": "caps"
+              }
+            ]
+          },
+          {
+            "id": 3,
+            "key": [
+              {
+                "id": "U_0424",
+                "text": "Ф",
+                "width": "100",
+                "nextlayer": "caps"
+              },
+              {
+                "id": "U_042B",
+                "text": "Ы",
+                "width": "100",
+                "nextlayer": "caps"
+              },
+              {
+                "id": "U_0412",
+                "text": "В",
+                "width": "100",
+                "nextlayer": "caps"
+              },
+              {
+                "id": "U_0410",
+                "text": "А",
+                "width": "100",
+                "nextlayer": "caps"
+              },
+              {
+                "id": "U_041F",
+                "text": "П",
+                "width": "100",
+                "nextlayer": "caps"
+              },
+              {
+                "id": "U_0420",
+                "text": "Р",
+                "width": "100",
+                "nextlayer": "caps"
+              },
+              {
+                "id": "U_041E",
+                "text": "О",
+                "width": "100",
+                "nextlayer": "caps"
+              },
+              {
+                "id": "U_04E6",
+                "text": "Ӧ",
+                "width": "100",
+                "nextlayer": "caps"
+              },
+              {
+                "id": "U_041B",
+                "text": "Л",
+                "width": "100",
+                "nextlayer": "caps"
+              },
+              {
+                "id": "U_0414",
+                "text": "Д",
+                "width": "100",
+                "nextlayer": "caps"
+              },
+              {
+                "id": "U_0408",
+                "text": "Ј",
+                "width": "100",
+                "nextlayer": "caps"
+              },
+              {
+                "id": "U_0416",
+                "text": "Ж",
+                "width": "100",
+                "nextlayer": "caps"
+              },
+              {
+                "id": "U_042D",
+                "text": "Э",
+                "width": "100",
+                "nextlayer": "caps"
+              }
+            ]
+          },
+          {
+            "id": 4,
+            "key": [
+              {
+                "id": "K_SHIFT",
+                "text": "*ShiftedLock*",
+                "width": "200",
+                "sp": "1",
+                "nextlayer": "default"
+              },
+              {
+                "id": "U_042F",
+                "text": "Я",
+                "width": "100",
+                "nextlayer": "caps"
+              },
+              {
+                "id": "U_0427",
+                "text": "Ч",
+                "width": "100",
+                "nextlayer": "caps"
+              },
+              {
+                "id": "U_0421",
+                "text": "С",
+                "width": "100",
+                "nextlayer": "caps"
+              },
+              {
+                "id": "U_041C",
+                "text": "М",
+                "width": "100",
+                "nextlayer": "caps"
+              },
+              {
+                "id": "U_0418",
+                "text": "И",
+                "width": "100",
+                "nextlayer": "caps"
+              },
+              {
+                "id": "U_0422",
+                "text": "Т",
+                "width": "100",
+                "nextlayer": "caps"
+              },
+              {
+                "id": "U_042C",
+                "text": "Ь",
+                "width": "100",
+                "nextlayer": "caps",
+                "sk": [
+                  {
+                    "id": "U_042A",
+                    "text": "Ъ",
+                    "width": "100",
+                    "nextlayer": "caps"
+                  }
+                ]
+              },
+              {
+                "id": "U_0411",
+                "text": "Б",
+                "width": "100",
+                "nextlayer": "caps"
+              },
+              {
+                "id": "U_042E",
+                "text": "Ю",
+                "width": "100",
+                "nextlayer": "caps"
+              },
+              {
+                "id": "K_BKSP",
+                "text": "*BkSp*",
+                "width": "200",
+                "sp": "1"
+              }
+            ]
+          },
+          {
+            "id": 5,
+            "key": [
+              {
+                "id": "K_NUMERALS",
+                "text": "!#1",
+                "width": "160",
+                "sp": "1",
+                "nextlayer": "numeric"
+              },
+              {
+                "id": "K_LOPT",
+                "text": "*Menu*",
+                "width": "120",
+                "sp": "1"
+              },
+              {
+                "id": "U_002C",
+                "text": ",",
+                "width": "110",
+                "nextlayer": "caps"
+              },
+              {
+                "id": "K_SPACE",
+                "text": "Алтайский",
+                "width": "640"
+              },
+              {
+                "id": "U_002E",
+                "text": ".",
+                "width": "110",
+                "nextlayer": "caps"
               },
               {
                 "id": "K_ENTER",

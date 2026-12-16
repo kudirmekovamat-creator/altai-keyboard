@@ -58,3 +58,7 @@ for key,c in a['desktop_altgr'].items():
     rule=('SHIFT ' if shift else '')+alt+(' CAPS ' if caps else ' NCAPS ')+'K_'+key
     assert chr(int(rulemap[rule],16))==(c.upper() if caps != shift else c)
 print('PASS: all 32 explicit Alt/Caps/Shift mappings (static only).')
+
+for name, target in [("default","shift"),("shift","caps"),("caps","default")]:
+ keys=[k for r in layers[name]["row"] for k in r["key"]]
+ assert any(k.get("nextlayer")==target and k["id"].startswith("K_SHIFT") for k in keys), (name,target)

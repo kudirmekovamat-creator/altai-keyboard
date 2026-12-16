@@ -1,5 +1,5 @@
-# Altai Keyboard 1.0.0
+# Altai Keyboard v1.0.4
 
-First public release candidate for the Altai language. Windows and Android device tests and in-place updates confirmed by the project owner. Includes four dedicated Altai letters on mobile, digit row, long-press ё/ъ and desktop Alt input with Caps Lock support.
+Mobile Shift now cycles through lowercase, single uppercase and Caps Lock without a time limit between taps. Windows layout retained. Tested by the project author on Windows and Android. If Caps Lock misbehaves after updating on Windows, restart and retest. MIT license. Other platforms remain untested.
 
-Known issue WIN-001: Keyman hotkeys can conflict with Windows Left Alt+Shift; see installation guides for the verified workaround. Windows reboot, right Alt, iOS, macOS and Linux remain untested. Keyman controls visual styling and may display registry-derived language labels. Released under the MIT License.
+Includes all 37 Altai letters, dedicated mobile keys for ј, ҥ, ӧ and ӱ, a digit row, long-press ё/ъ and desktop Alt input. Known issue WIN-001: Keyman hotkeys can conflict with Windows Left Alt+Shift; see installation guides. Windows reboot resolved the reported Caps Lock malfunction; its cause is unknown. Right Alt, iOS, macOS, Linux and Web remain untested. Keyman may display registry-derived language labels.

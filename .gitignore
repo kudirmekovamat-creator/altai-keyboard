@@ -2,3 +2,6 @@ build/
 *.kmp
 *.kmx
 __pycache__/
+
+*.kpj.user
+keyman/source/altai.js

@@ -1,12 +1,66 @@
 <?xml version="1.0" encoding="utf-8"?>
 <Package>
-  <System><KeymanDeveloperVersion>18.0.255.0</KeymanDeveloperVersion><FileVersion>7.0</FileVersion></System>
-  <Options><WelcomeFile>welcome.htm</WelcomeFile></Options>
-  <Info><Name URL="">Altai Keyboard</Name><Version URL="">1.0.0</Version></Info>
+  <System>
+    <KeymanDeveloperVersion>18.0.255.0</KeymanDeveloperVersion>
+    <FileVersion>7.0</FileVersion>
+  </System>
+  <Options>
+    <ExecuteProgram></ExecuteProgram>
+    <LicenseFile>..\LICENSE.md</LicenseFile>
+    <WelcomeFile>welcome.htm</WelcomeFile>
+    <MSIFileName></MSIFileName>
+    <MSIOptions></MSIOptions>
+    <FollowKeyboardVersion/>
+  </Options>
+  <StartMenu>
+    <Folder></Folder>
+    <Items/>
+  </StartMenu>
+  <Info>
+    <Name URL="">Altai Keyboard</Name>
+    <Version URL=""></Version>
+    <Copyright URL="">2026 ©Амат Кудирмеков</Copyright>
+    <Author URL="mailto:Kudirmekov@yandex.ru">Амат Кудирмеков</Author>
+    <WebSite URL="https://github.com/kudirmekovamat-creator/altai-keyboard">https://github.com/kudirmekovamat-creator/altai-keyboard</WebSite>
+    <Description URL="">Altai Keyboard provides a Cyrillic keyboard layout for the Altai language, supporting all 37 letters of the Altai alphabet, including Ј, Ҥ, Ӧ and Ӱ.
+
+Designed for desktop computers and mobile devices.
+
+This is an independent open-source project distributed under the MIT License.</Description>
+  </Info>
   <Files>
-    <File><Name>altai.kmx</Name><Description>Keyboard Altai</Description><CopyLocation>0</CopyLocation><FileType>.kmx</FileType></File>
-    <File><Name>altai.js</Name><Description>Mobile keyboard</Description><CopyLocation>0</CopyLocation><FileType>.js</FileType></File>
-    <File><Name>welcome.htm</Name><Description>Welcome</Description><CopyLocation>0</CopyLocation><FileType>.htm</FileType></File>
+    <File>
+      <Name>welcome.htm</Name>
+      <Description>Welcome</Description>
+      <CopyLocation>0</CopyLocation>
+      <FileType>.htm</FileType>
+    </File>
+    <File>
+      <Name>..\build\altai.js</Name>
+      <Description>File altai.js</Description>
+      <CopyLocation>0</CopyLocation>
+      <FileType>.js</FileType>
+    </File>
+    <File>
+      <Name>..\build\altai.kmx</Name>
+      <Description>Keyboard Altai Keyboard</Description>
+      <CopyLocation>0</CopyLocation>
+      <FileType>.kmx</FileType>
+    </File>
+    <File>
+      <Name>..\LICENSE.md</Name>
+      <Description>File LICENSE.md</Description>
+      <CopyLocation>0</CopyLocation>
+      <FileType>.md</FileType>
+    </File>
   </Files>
-  <Keyboards><Keyboard><Name>Altai Keyboard</Name><ID>altai</ID><Version>1.0.0</Version><Languages><Language ID="alt">Altai</Language></Languages></Keyboard></Keyboards>
+  <Keyboards>
+    <Keyboard>
+      <ID>altai</ID>
+      <Languages>
+        <Language ID="alt">Altai (Cyrillic, Russian Federation)</Language>
+      </Languages>
+    </Keyboard>
+  </Keyboards>
+  <Strings/>
 </Package>
